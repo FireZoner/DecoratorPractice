@@ -9,7 +9,7 @@ package com.main;
  * @author zubbo
  */
 public abstract class DishDecorator implements Dish {
-    public Dish decoratedDish;
+    private final Dish decoratedDish;
     
     public DishDecorator(Dish decoratedDish) {
         this.decoratedDish = decoratedDish;
